@@ -1,7 +1,7 @@
 name = "SymbolicControlSystems"
 uuid = "886cb795-8fd3-4b11-92f6-8071e46f71c5"
-authors = ["Fredrik Bagge Carlson"]
 version = "0.3.2"
+authors = ["Fredrik Bagge Carlson"]
 
 [deps]
 ControlSystemsBase = "aaaaaaaa-a6ca-5380-bf3e-84a91bcd477e"
@@ -14,7 +14,7 @@ Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
 
 [compat]
 ControlSystemsBase = "1"
-Latexify = "0.14, 0.15, 0.16"
+Latexify = "0.14, 0.15, 0.16, 0.17"
 SymPy = "2"
 SymbolicUtils = "4"
 Symbolics = "7"
